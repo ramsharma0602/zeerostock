@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "name": "Industrial Steel Pipes",
+    "category": "Construction",
+    "price": 45.99,
+    "quantity": 200,
+    "supplier": "MetalWorks Ltd",
+    "location": "Mumbai"
+  },
+  {
+    "id": 2,
+    "name": "Hydraulic Pump Unit",
+    "category": "Machinery",
+    "price": 1250.0,
+    "quantity": 15,
+    "supplier": "TechMach Pvt Ltd",
+    "location": "Pune"
+  },
+  {
+    "id": 3,
+    "name": "Copper Wiring Rolls",
+    "category": "Electrical",
+    "price": 320.5,
+    "quantity": 80,
+    "supplier": "ElectroSupply Co",
+    "location": "Chennai"
+  },
+  {
+    "id": 4,
+    "name": "Safety Helmets (bulk)",
+    "category": "Safety",
+    "price": 12.0,
+    "quantity": 500,
+    "supplier": "SafeGuard Industries",
+    "location": "Delhi"
+  },
+  {
+    "id": 5,
+    "name": "Industrial Air Compressor",
+    "category": "Machinery",
+    "price": 3400.0,
+    "quantity": 5,
+    "supplier": "TechMach Pvt Ltd",
+    "location": "Pune"
+  },
+  {
+    "id": 6,
+    "name": "Galvanized Steel Sheets",
+    "category": "Construction",
+    "price": 89.0,
+    "quantity": 150,
+    "supplier": "MetalWorks Ltd",
+    "location": "Mumbai"
+  },
+  {
+    "id": 7,
+    "name": "LED Flood Lights",
+    "category": "Electrical",
+    "price": 55.75,
+    "quantity": 300,
+    "supplier": "ElectroSupply Co",
+    "location": "Chennai"
+  },
+  {
+    "id": 8,
+    "name": "Fire Extinguishers",
+    "category": "Safety",
+    "price": 75.0,
+    "quantity": 120,
+    "supplier": "SafeGuard Industries",
+    "location": "Delhi"
+  },
+  {
+    "id": 9,
+    "name": "Conveyor Belt System",
+    "category": "Machinery",
+    "price": 8900.0,
+    "quantity": 3,
+    "supplier": "AutoLine Systems",
+    "location": "Hyderabad"
+  },
+  {
+    "id": 10,
+    "name": "PVC Pipes (20ft)",
+    "category": "Construction",
+    "price": 18.5,
+    "quantity": 600,
+    "supplier": "BuildRight Supplies",
+    "location": "Bangalore"
+  },
+  {
+    "id": 11,
+    "name": "Circuit Breakers",
+    "category": "Electrical",
+    "price": 140.0,
+    "quantity": 90,
+    "supplier": "ElectroSupply Co",
+    "location": "Chennai"
+  },
+  {
+    "id": 12,
+    "name": "High-Vis Safety Vests",
+    "category": "Safety",
+    "price": 8.99,
+    "quantity": 1000,
+    "supplier": "SafeGuard Industries",
+    "location": "Delhi"
+  }
+]

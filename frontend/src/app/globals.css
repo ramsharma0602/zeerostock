@@ -1,0 +1,194 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@400;500&display=swap');
+
+/* ================= RESET ================= */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ================= LIGHT THEME ================= */
+:root {
+  /* ===== BACKGROUND ===== */
+  --bg: #f5f7f8;          /* main page background (soft gray) */
+  --bg-soft: #eef2f3;     /* sections */
+
+  /* ===== SURFACE (IMPORTANT) ===== */
+  --surface: #ffffff;     /* cards, table, sidebar */
+  --surface-2: #fafcfc;   /* hover / alt rows */
+  --surface-hover: #f1f5f5;
+
+  /* ===== BORDER ===== */
+  --border: #e3e8ea;
+  --border-light: #edf1f2;
+  --border-strong: #d6dcde;
+
+  /* ===== ACCENT ===== */
+  --accent: #c8f135;
+  --accent-hover: #b4dd2f;
+  --accent-soft: #f4fbdc;
+  --accent-light: #eef5d7;
+
+  /* ===== TEXT ===== */
+  --text: #111414;
+  --text-muted: #6b7373;
+  --text-dim: #8a9191;
+  --text-light: #a5adad;
+
+  /* ===== STATUS ===== */
+  --danger: #e54848;
+  --success: #22c55e;
+  --warning: #f59e0b;
+
+  /* ===== TAG COLORS ===== */
+  --tag-construction: #f5a623;
+  --tag-machinery: #4a90d9;
+  --tag-electrical: #c8f135;
+  --tag-safety: #e85d7a;
+
+  /* ===== UI ===== */
+  --radius: 10px;
+  --shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+/* ================= BASE ================= */
+html, body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Syne', sans-serif;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ================= SCROLL ================= */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-thumb {
+  background: #d0d6d8;
+  border-radius: 4px;
+}
+
+/* ================= SELECTION ================= */
+::selection {
+  background: var(--accent);
+  color: #000;
+}
+
+/* ================= INPUT ================= */
+input, select, button {
+  font-family: 'Syne', sans-serif;
+}
+
+.input, .select {
+  width: 100%;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 10px 12px;
+  border-radius: var(--radius-md);
+  color: var(--text);
+  transition: var(--transition);
+}
+
+.input::placeholder {
+  color: var(--text-light);
+}
+
+.input:focus, .select:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px rgba(200, 241, 53, 0.25);
+  outline: none;
+}
+
+/* remove arrows */
+input[type='number']::-webkit-inner-spin-button,
+input[type='number']::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* ================= BUTTON ================= */
+button {
+  background: var(--accent);
+  color: #000;
+  border: none;
+  padding: 10px 16px;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+button:hover {
+  background: var(--accent-hover);
+}
+
+/* ================= SIDEBAR ================= */
+.sidebar {
+  background: var(--surface);
+  border-right: 1px solid var(--border);
+}
+
+/* ================= HEADER ================= */
+.headerRule {
+  background: linear-gradient(to right, var(--accent), transparent);
+}
+
+/* ================= TABLE ================= */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--surface);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.table th {
+  background: var(--bg-soft);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  color: var(--text-dim);
+  padding: 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.table td {
+  padding: 12px;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.row:hover {
+  background: var(--surface-hover);
+}
+
+/* ================= EMPTY STATE ================= */
+.emptyState {
+  background: var(--surface);
+  border: 1px dashed var(--border);
+  border-radius: var(--radius-lg);
+  padding: 3rem;
+}
+
+.emptyTitle {
+  color: var(--text-muted);
+}
+
+.emptySubtitle {
+  color: var(--text-dim);
+}
+
+/* ================= BADGE ================= */
+.badge {
+  padding: 4px 8px;
+  font-size: 0.7rem;
+  border-radius: var(--radius-sm);
+  background: var(--accent-soft);
+  color: #000;
+  font-weight: 600;
+}
+
+/* ================= PRICE ================= */
+.price {
+  color: #111;
+  font-weight: 600;
+}
